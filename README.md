@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0048-rotate-image) |
 | [0326-power-of-three](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0326-power-of-three) |
+| [0415-add-strings](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1248-count-number-of-nice-subarrays) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0383-ransom-note) |
+| [0415-add-strings](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0415-add-strings) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1021-remove-outermost-parentheses](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0415-add-strings) |
 | [1920-build-array-from-permutation](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/2181-merge-nodes-in-between-zeros) |
