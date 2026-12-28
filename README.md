@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0090-subsets-ii) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0455-assign-cookies) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1927-sum-game](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1927-sum-game) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0055-jump-game) |
 | [0509-fibonacci-number](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
