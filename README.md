@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0455-assign-cookies) |
 | [0654-maximum-binary-tree](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0654-maximum-binary-tree) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0875-koko-eating-bananas](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0875-koko-eating-bananas) |
 | [0941-valid-mountain-array](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0941-valid-mountain-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0455-assign-cookies) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0240-search-a-2d-matrix-ii) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [3446-sort-matrix-by-diagonals](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/3446-sort-matrix-by-diagonals) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/3898-find-the-degree-of-each-vertex) |
