@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -443,4 +444,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/2400030532/https-github.com-2400030532-leethub/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
